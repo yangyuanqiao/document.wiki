@@ -30,7 +30,8 @@
 * 1、url: exams/authorize/{autoid}
 * 2、请求字段参数说明：
 * 3, 返回json示例
-```
+
+```JavaScript
 {
 	"code": 0,
 	"message":"验证码校验成功",
