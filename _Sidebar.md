@@ -1,6 +1,5 @@
 [首页](home)
-44444
-
-rrrr
-
-uuuu
+[java](java)
+[sql](sql)
+[设计模式](design_patten)
+[javascript](javascript)
